@@ -1,0 +1,22 @@
+[
+  {
+    "id": 2,
+    "title": "Uy vazifasini bajarish",
+    "completed": true
+  },
+  {
+    "id": 3,
+    "title": "darsga borish",
+    "completed": false
+  },
+  {
+    "id": 4,
+    "title": "choy ichish",
+    "completed": true
+  },
+  {
+    "id": 5,
+    "title": "uxlash",
+    "completed": true
+  }
+]
